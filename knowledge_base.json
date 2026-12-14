@@ -1,0 +1,98 @@
+[
+  {
+    "id": "sleep_individual",
+    "topic": "sleep",
+    "keywords": "sleep hours need individual personal recommendation 7-9 duration short sleep",
+    "text": "An international expert consensus on sleep in athletes says that a blanket recommendation such as 7 to 9 hours a night is unlikely to be ideal for everyone's health and performance. It recommends an individualised approach that takes the athlete's own perceived sleep needs into account.",
+    "cite": "Walsh 2021",
+    "ref": "Walsh NP, Halson SL, Sargent C, et al. Sleep and the athlete: narrative review and 2021 expert consensus recommendations. Br J Sports Med 2021;55(7):356-368. doi:10.1136/bjsports-2020-102025"
+  },
+  {
+    "id": "sleep_training_load",
+    "topic": "sleep",
+    "keywords": "sleep inadequacy intensified training overreaching overtraining fatigue hard training block poor sleep",
+    "text": "The same review notes that elite athletes are particularly prone to inadequate sleep, for example during periods of intensified training and when they report symptoms of over-reaching and overtraining.",
+    "cite": "Walsh 2021",
+    "ref": "Walsh NP, Halson SL, Sargent C, et al. Sleep and the athlete: narrative review and 2021 expert consensus recommendations. Br J Sports Med 2021;55(7):356-368. doi:10.1136/bjsports-2020-102025"
+  },
+  {
+    "id": "hrv_guided_meta",
+    "topic": "hrv",
+    "keywords": "hrv heart rate variability guided training baseline low hrv recovery autonomic vagal resting heart rate adapt training",
+    "text": "A systematic review with meta-analysis found that training adjusted by heart rate variability (HRV) was better than a fixed plan at improving vagal-related HRV measures, but not resting heart rate. Effects on maximal aerobic capacity and endurance performance were small and not statistically significant, and fewer people responded negatively to HRV-guided training.",
+    "cite": "Manresa-Rocamora 2021",
+    "ref": "Manresa-Rocamora A, Sarabia JM, Javaloyes A, Flatt AA, Moya-Ramon M. Heart rate variability-guided training for enhancing cardiac-vagal modulation, aerobic fitness, and endurance performance: a methodological systematic review with meta-analysis. Int J Environ Res Public Health 2021;18(19):10299. doi:10.3390/ijerph181910299"
+  },
+  {
+    "id": "hrv_baseline_method",
+    "topic": "hrv",
+    "keywords": "hrv baseline rolling average fixed reference values method personal baseline measurement",
+    "text": "The authors of that meta-analysis state that best practice for choosing HRV indices, the recording position, and how to set baseline reference values (fixed or rolling averages) still needs further study. HRV-based readiness should therefore be treated as guidance rather than a precise measurement.",
+    "cite": "Manresa-Rocamora 2021",
+    "ref": "Manresa-Rocamora A, Sarabia JM, Javaloyes A, Flatt AA, Moya-Ramon M. Heart rate variability-guided training for enhancing cardiac-vagal modulation, aerobic fitness, and endurance performance: a methodological systematic review with meta-analysis. Int J Environ Res Public Health 2021;18(19):10299. doi:10.3390/ijerph181910299"
+  },
+  {
+    "id": "hrv_wearables_meta",
+    "topic": "hrv",
+    "keywords": "wearable hrv monitored endurance training fewer hard sessions moderate high intensity adjust training non-responders",
+    "text": "A systematic review of endurance training guided by HRV from wearable devices found that HRV-guided programmes usually included fewer moderate and high intensity sessions than predefined programmes. They had a medium-sized positive effect on submaximal physiological measures, a small and non-significant effect on performance, and fewer non-responders.",
+    "cite": "J Sci Med Sport 2021",
+    "ref": "Monitoring and adapting endurance training on the basis of heart rate variability monitored by wearable technologies: a systematic review with meta-analysis. J Sci Med Sport 2021;24(11):1180-1192. doi:10.1016/j.jsams.2021.04.012 (PMID 34489178; add the author list from PubMed)"
+  },
+  {
+    "id": "low_energy_availability",
+    "topic": "energy",
+    "keywords": "low energy availability under-eating too few calories deficit calorie intake exercise expenditure performance endurance strength mood",
+    "text": "The IOC consensus statement defines low energy availability as eating too little relative to the energy spent in exercise. When it is prolonged or severe it can cause Relative Energy Deficiency in Sport (REDs), with effects that include reduced endurance capacity, lower muscle strength, and low mood and motivation.",
+    "cite": "Mountjoy 2023 (IOC)",
+    "ref": "Mountjoy M, Ackerman KE, Bailey DM, et al. 2023 International Olympic Committee's consensus statement on Relative Energy Deficiency in Sport (REDs). Br J Sports Med 2023;57(17):1073-1098. doi:10.1136/bjsports-2023-106994"
+  },
+  {
+    "id": "reds_overtraining_overlap",
+    "topic": "energy",
+    "keywords": "overtraining syndrome fatigue poor recovery under-eating low carbohydrate energy exclude cause",
+    "text": "The IOC statement notes considerable overlap between the symptoms of REDs and overtraining syndrome, and stresses that low energy or low carbohydrate availability should be excluded before concluding that someone is overtrained. Poor recovery can sometimes be a fuelling problem rather than a training problem.",
+    "cite": "Mountjoy 2023 (IOC)",
+    "ref": "Mountjoy M, Ackerman KE, Bailey DM, et al. 2023 International Olympic Committee's consensus statement on Relative Energy Deficiency in Sport (REDs). Br J Sports Med 2023;57(17):1073-1098. doi:10.1136/bjsports-2023-106994"
+  },
+  {
+    "id": "carb_availability",
+    "topic": "energy",
+    "keywords": "carbohydrate availability low carbohydrate immunity iron bone training fuel carbs",
+    "text": "Recent evidence summarised in the IOC statement shows that low carbohydrate availability can speed up the development of REDs and is associated with poorer bone health, lowered immunity and depleted iron, in some cases even without low overall energy availability.",
+    "cite": "Mountjoy 2023 (IOC)",
+    "ref": "Mountjoy M, Ackerman KE, Bailey DM, et al. 2023 International Olympic Committee's consensus statement on Relative Energy Deficiency in Sport (REDs). Br J Sports Med 2023;57(17):1073-1098. doi:10.1136/bjsports-2023-106994"
+  },
+  {
+    "id": "led_mood_fatigue",
+    "topic": "energy",
+    "keywords": "mood changes fatigue low energy availability early warning signs psychological under-eating tired",
+    "text": "A narrative review from a subgroup of the IOC consensus reports that early psychological indicators associated with problematic low energy availability are mood changes, fatigue and psychological conflict.",
+    "cite": "IOC REDs mental health 2023",
+    "ref": "Intersection of mental health issues and Relative Energy Deficiency in Sport (REDs): a narrative review by a subgroup of the IOC consensus on REDs. Br J Sports Med 2023;57(17):1127-1135. doi:10.1136/bjsports-2023-106867"
+  },
+  {
+    "id": "protein_daily",
+    "topic": "protein",
+    "keywords": "protein daily intake grams per kilogram muscle build maintain cut deficit training recovery",
+    "text": "The International Society of Sports Nutrition position stand states that 1.4 to 2.0 grams of protein per kilogram of body weight per day is sufficient for most exercising people to build and maintain muscle.",
+    "cite": "Jager 2017 (ISSN)",
+    "ref": "Jager R, Kerksick CM, Campbell BI, et al. International Society of Sports Nutrition position stand: protein and exercise. J Int Soc Sports Nutr 2017;14:20. doi:10.1186/s12970-017-0177-8"
+  },
+  {
+    "id": "protein_per_meal",
+    "topic": "protein",
+    "keywords": "protein dose per meal timing distribution every 3-4 hours after training recovery meal",
+    "text": "The same position stand suggests a protein dose of about 0.25 grams of high-quality protein per kilogram of body weight, or roughly 20 to 40 grams, per meal, ideally spread evenly across the day every three to four hours.",
+    "cite": "Jager 2017 (ISSN)",
+    "ref": "Jager R, Kerksick CM, Campbell BI, et al. International Society of Sports Nutrition position stand: protein and exercise. J Int Soc Sports Nutr 2017;14:20. doi:10.1186/s12970-017-0177-8"
+  },
+  {
+    "id": "endurance_carbs_protein",
+    "topic": "protein",
+    "keywords": "endurance athletes carbohydrate intake performance protein muscle damage recovery running cycling",
+    "text": "For endurance athletes, the position stand advises focusing on adequate carbohydrate intake for performance, and notes that adding protein may help offset muscle damage and promote recovery.",
+    "cite": "Jager 2017 (ISSN)",
+    "ref": "Jager R, Kerksick CM, Campbell BI, et al. International Society of Sports Nutrition position stand: protein and exercise. J Int Soc Sports Nutr 2017;14:20. doi:10.1186/s12970-017-0177-8"
+  }
+]

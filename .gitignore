@@ -1,0 +1,14 @@
+# secrets and credentials: never commit these
+client_secret.json
+tokens.json
+.env
+
+# personal health data
+recovery.db
+raw/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.github/modernize/
